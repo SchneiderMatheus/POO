@@ -236,6 +236,15 @@ public class Aula17 {
         • TreeMap - mais lento (operações O(log(n)) em árvore rubro-negra) e ordenado pelo
         compareTo do objeto (ou Comparator)
         • LinkedHashMap - velocidade intermediária e elementos na ordem em que são adicionados
+
+        Alguns métodos importantes
+        • put(key, value), remove(key), containsKey(key), get(key)
+        • Baseado em equals e hashCode
+        • Se equals e hashCode não existir, é usada comparação de ponteiros
+        • clear()
+        • size()
+        • keySet() - retorna um Set<K>
+        • values() - retornaa um Collection<V>
          */
     }
 }
