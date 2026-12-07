@@ -91,6 +91,20 @@ Tipagem dinâmica / inferência de tipos                      raro              
                     Operador ::
                     Sintaxe:
                     Classe::método
+
+
+
+
+
+                    Expressividade / código conciso
+                Integer sum = 0;
+                for (Integer x : list) {
+                sum += x;
+                }
+                
+                vs.
+
+                Integer sum = list.stream().reduce(0, Integer::sum);
 */
     }
 }
