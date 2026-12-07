@@ -117,9 +117,23 @@ Tipagem dinâmica / inferência de tipos                      raro              
         list.add(new Product("Tablet", 450.00));
 
         list.sort((p1, p2) -> p1.getPrice().compareTo(p2.getPrice()));
-        
+
         list.forEach(System.out::println);
     }
+
+
+        O que são "expressões lambda"?
+Em programação funcional, expressão lambda corresponde a uma
+função anônima de primeira classe.
+    public class Program {
+        public static int compareProducts(Product p1, Product p2) {
+        return p1.getPrice().compareTo(p2.getPrice());
+        }
+        public static void main(String[] args) {
+        (...)
+        list.sort(Program::compareProducts);
+        list.sort((p1, p2) -> p1.getPrice().compareTo(p2.getPrice()));
+        (...)
 */
     }
 }
