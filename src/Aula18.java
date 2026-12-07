@@ -52,11 +52,11 @@ Tipagem dinâmica / inferência de tipos                      raro              
             public static int globalValue = 3;
             public static void main(String[] args) {
                 int[] vect = new int[] {3, 4, 5};
-                changeOddValues(vect);
+                changeOddValues(vect); 
                 System.out.println(Arrays.toString(vect));
             }
 
-            public static void changeOddValues(int[] numbers) {
+            public static void changeOddValues(int[] numbers) { // o valor dessa função dependo de um valor fora (que no caso e o globalvalue), por isso ela não tem transparencia referencial
                 for (int i=0; i<numbers.length; i++) {
                     if (numbers[i] % 2 != 0) {
                         numbers[i] += globalValue;
