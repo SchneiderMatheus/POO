@@ -20,6 +20,26 @@ public class Aula18 {
         • Funcional (Haskell, Closure, Clean, Erlang)
         • Lógico (Prolog)
         • Multiparadigma (JavaScript, Java (8+), C# (3+), Ruby, Python, Go) 
+
+        Paradigma funcional de programação
+        Baseado no formalismo matemático Cálculo Lambda (Church 1930):
+
+                                                            Programação Imperativa                       Programação Funcional
+Como se descreve algo a ser computado                      (*) comandos("como" - imperativa)             expressões  ("o quê" - declarativa)
+
+Funções possuem transparência referencial                   fraco                                        forte
+(ausência de efeitos colaterais) 
+
+Objetos imutáveis (*)                                       raro                                         comum
+
+
+Funções são objetos de primeira ordem                       não                                          sim
+
+
+Expressividade / código conciso                             baixa                                        alta
+
+
+Tipagem dinâmica / inferência de tipos                      raro                                         comum
 */
     }
 }
