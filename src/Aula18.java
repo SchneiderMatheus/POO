@@ -150,6 +150,17 @@ função anônima de primeira classe.
         public static void main(String[] args) {
         (...)
         list.sort(new MyComparator());
+
+
+        Algumas outras interfaces funcionais comuns
+        • Predicate
+        • https://docs.oracle.com/javase/8/docs/api/java/util/function/Predicate.html
+        • Function
+        • https://docs.oracle.com/javase/8/docs/api/java/util/function/Function.html
+        • Consumer
+        • https://docs.oracle.com/javase/8/docs/api/java/util/function/Consumer.html
+        • Nota: ao contrário das outras interfaces funcionais, no caso do Consumer, é
+        esperado ele possa gerar efeitos colaterais
 */
     }
 }
