@@ -161,6 +161,14 @@ função anônima de primeira classe.
         • https://docs.oracle.com/javase/8/docs/api/java/util/function/Consumer.html
         • Nota: ao contrário das outras interfaces funcionais, no caso do Consumer, é
         esperado ele possa gerar efeitos colaterais
+
+
+        Versões:
+        • Implementação da interface
+        • Reference method com método estático
+        • Reference method com método não estático
+        • Expressão lambda declarada
+        • Expressão lambda inline
 */
     }
 }
