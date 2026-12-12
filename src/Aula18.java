@@ -200,6 +200,13 @@ função que aplica uma função a todos elementos de uma stream.
 • Conversões:
 • List para stream: .stream()
 • Stream para List: .collect(Collectors.toList())
+
+Criando funções que recebem funções como argumento
+
+Recordando
+• removeIf(Predicate)
+• foreach(Consumer)
+• map(Function)
 */
     }
 }
