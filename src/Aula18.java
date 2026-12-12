@@ -193,6 +193,13 @@ list.add(new Product("Tv", 900.00));
 list.add(new Product("Mouse", 50.00));
 list.add(new Product("Tablet", 350.50));
 list.add(new Product("HD Case", 80.90));
+
+Nota sobre a função map
+• A função "map" (não confunda com a estrutura de dados Map) é uma
+função que aplica uma função a todos elementos de uma stream.
+• Conversões:
+• List para stream: .stream()
+• Stream para List: .collect(Collectors.toList())
 */
     }
 }
