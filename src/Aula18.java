@@ -207,6 +207,16 @@ Recordando
 • removeIf(Predicate)
 • foreach(Consumer)
 • map(Function)
+
+
+Stream
+• É uma sequencia de elementos advinda de uma fonte de dados que
+oferece suporte a "operações agregadas".
+• Fonte de dados: coleção, array, função de iteração, recurso de E/S
+• Sugestão de leitura:
+http://www.oracle.com/technetwork/pt/articles/java/streams-api-java-8-3410098-ptb.html
+
+
 */
     }
 }
