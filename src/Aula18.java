@@ -216,7 +216,14 @@ oferece suporte a "operações agregadas".
 • Sugestão de leitura:
 http://www.oracle.com/technetwork/pt/articles/java/streams-api-java-8-3410098-ptb.html
 
-
+Características
+• Stream é uma solução para processar sequências de dados de forma: • Declarativa (iteração interna: escondida do programador)
+• Parallel-friendly (imutável -> thread safe)
+• Sem efeitos colaterais
+• Sob demanda (lazy evaluation)
+• Acesso sequencial (não há índices)
+• Single-use: só pode ser "usada" uma vez
+• Pipeline: operações em streams retornam novas streams. Então é possível criar uma cadeia de operações (fluxo de processamento).
 */
     }
 }
