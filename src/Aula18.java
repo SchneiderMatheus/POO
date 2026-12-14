@@ -234,6 +234,32 @@ uma terminal.
 • Operação terminal:
 • Produz um objeto não-stream (coleção ou outro)
 • Determina o fim do processamento da stream
+
+Operações intermediárias
+• filter
+• map
+• flatmap
+• peek
+• distinct
+• sorted
+• skip
+• limit (*)
+* short-circuit
+
+Operações terminais
+• forEach
+• forEachOrdered
+• toArray
+• reduce
+• collect
+• min
+• max
+• count
+• anyMatch (*)
+• allMatch (*)
+• noneMatch (*)
+• findFirst (*)
+• findAny (*
 */
     }
 }
