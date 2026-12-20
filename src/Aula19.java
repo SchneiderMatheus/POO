@@ -31,6 +31,8 @@ public class Aula19 {
     FROM PRODUCT
     INNER JOIN CATEGORY cat ON PRODUCT.CATEGORY_ID = cat.ID
     WHERE CATEGORY.NAME = 'Computers'
+
+    teste 1
          */
     }
 }
