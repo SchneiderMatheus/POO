@@ -10,7 +10,7 @@ public class Aula19 {
 
     Operação "produto cartesiano":SELECT *
                                 FROM PRODUCT, CATEGORY
-
+        Operação Junção:
     SELECT *
     FROM PRODUCT, CATEGORY
     WHERE
@@ -19,6 +19,18 @@ public class Aula19 {
     SELECT *
     FROM PRODUCT
     INNER JOIN CATEGORY catON PRODUCT.CATEGORY_ID = cat.ID
+
+        Operação Restrição:
+    SELECT *
+    FROM PRODUCT
+    INNER JOIN CATEGORY cat ON PRODUCT.CATEGORY_ID = cat.ID
+    WHERE CATEGORY.NAME = 'Computers'
+
+        Operação Projeção
+    SELECT PRODUCT.*, CATEGORY.NAME
+    FROM PRODUCT
+    INNER JOIN CATEGORY cat ON PRODUCT.CATEGORY_ID = cat.ID
+    WHERE CATEGORY.NAME = 'Computers'
          */
     }
 }
