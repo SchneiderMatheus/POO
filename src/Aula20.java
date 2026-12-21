@@ -71,6 +71,30 @@ Checklist:
  Fazer um pequeno programa para recuperar os departamentos
  Na classe DB, criar métodos auxiliares estáticos para fechar ResultSet e Statement
 
+Demo: inserir dados
+Código fonte: https://github.com/acenelio/jdbc3
+API:
+ PreparedStatement
+ executeUpdate
+ Statement.RETURN_GENERATED_KEYS
+ getGeneratedKeys
+Checklist:
+ Inserção simples com preparedStatement
+ Inserção com recuperação de Id
+Demo: atualizar dados
+Código fonte: https://github.com/acenelio/jdbc4
+Demo: deletar dados
+Código fonte: https://github.com/acenelio/jdbc5
+Checklist:
+ Criar DbIntegrityException
+ Tratar a exceção de integridade referencial
+Demo: transações
+Referências: https://www.ibm.com/support/knowledgecenter/en/SSGMCP_5.4.0/product-overview/acid.html
+Código fonte: https://github.com/acenelio/jdbc6
+API:
+ setAutoCommit(false)
+ commit()
+ rollback()
          */
     }
 }
