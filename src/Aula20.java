@@ -56,6 +56,21 @@ useSSL=false
  No pacote "db", criar uma classe DB com métodos estáticos auxiliares
 o Obter e fechar uma conexão com o banco
 
+Demo: recuperar dados
+Script SQL: material de apoio ou https://github.com/acenelio/demo-dao-jdbc/blob/master/database.sql
+Código fonte: https://github.com/acenelio/jdbc2
+API:
+ Statement
+ ResultSet
+o first() [move para posição 1, se houver]
+o beforeFirst() [move para posição 0]
+o next() [move para o próximo, retorna false se já estiver no último]
+o absolute(int) [move para a posição dada, lembrando que dados reais começam em 1]
+Checklist:
+ Usar o script SQL para criar a base de dados "coursejdbc"
+ Fazer um pequeno programa para recuperar os departamentos
+ Na classe DB, criar métodos auxiliares estáticos para fechar ResultSet e Statement
+
          */
     }
 }
